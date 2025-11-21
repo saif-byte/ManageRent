@@ -1,0 +1,139 @@
+.properties-container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.properties-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid #e0e0e0;
+  border-left-color: #28a745;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-left h1 {
+  font-size: 24px;
+  color: var(--primary-blue);
+}
+
+.header-meta {
+  color: #666;
+  font-size: 14px;
+  border-left: 1px solid #ccc;
+  padding-left: 16px;
+}
+
+.header-meta a {
+  color: var(--secondary-blue);
+  margin-left: 4px;
+}
+
+.btn-primary-dark {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.property-card {
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.property-main {
+  padding: 24px;
+  display: flex;
+  gap: 24px;
+}
+
+.property-image-placeholder {
+  width: 160px;
+  height: 100px;
+  background-color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.property-details h2 {
+  font-size: 18px;
+  color: var(--primary-blue);
+  margin-bottom: 4px;
+}
+
+.property-address {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.spec-label {
+  font-size: 10px;
+  color: #666;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.spec-value {
+  color: #333;
+}
+
+.property-alert {
+  background-color: #e6f7ff;
+  padding: 16px 24px;
+  border-top: 1px solid #bae7ff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alert-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--primary-blue);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.alert-icon {
+  fill: var(--primary-blue);
+  color: white;
+}
+
+.btn-text-blue {
+  background: none;
+  color: var(--secondary-blue);
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  text-align: left;
+  padding-left: 30px;
+}
